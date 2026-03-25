@@ -1,0 +1,49 @@
+body {
+  font-family: Arial;
+  padding: 20px;
+}
+
+
+/* Affordance Principle - Blue color border */
+
+#actionBtn {
+  padding: 10px 20px; 
+  border: 3px solid #0056b3;   /* blue */
+  background: white;
+  cursor: pointer;
+}
+
+
+/* Mapping Principle - Green color border */
+
+#status {
+  margin-top: 10px;
+  border: 3px solid #19bf40; /* Green */
+  padding: 10px;
+  min-height: 20px;
+}
+
+/* Feedback Principle - Yellow color background on click */
+
+.click-feedback {
+  background-color: #f8e222 !important; /* Yellow */
+  transform: scale(0.95);
+}
+
+
+
+/* Constraint Principle - Red border when disabled */
+
+.constrained {
+  border-color: #e02336 !important; /* Red */
+}
+
+
+
+/* Signifier Principle - Purple background when disabled */
+
+.disabled-signifier {
+  background-color: #6d41be !important; /* Purple */
+  color: white;
+  opacity: 0.7;
+}
